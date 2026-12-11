@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dbkt"
+version = "0.1.0"
+description = "Dynamic Bayesian Knowledge Tracing with student-level parameters, fatigue, forgetting and multi-skill questions"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = [
+    "torch>=2.0",
+    "numpy>=1.23",
+    "pandas>=2.0",
+    "scikit-learn>=1.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+dbkt = "dbkt.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["dbkt*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]

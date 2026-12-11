@@ -1,0 +1,16 @@
+# Datasets and training output
+*.csv
+*.pt
+runs/
+
+# Python
+__pycache__/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+
+# macOS
+.DS_Store

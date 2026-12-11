@@ -10,6 +10,9 @@ adapting to each new student as they answer.
 It works with any dataset of student answers: you describe your columns once, and
 the same model, training and evaluation code runs on it.
 
+To turn a student's knowledge state into tailored tutoring feedback from an LLM, see the
+companion package [dbkt-feedback](https://github.com/d1sha1/dbkt-feedback).
+
 ## The model
 
 Classic BKT tracks, for each skill, the probability $P(L_t)$ that a student has
